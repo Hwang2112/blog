@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8개월 아기와 크리스마스 연휴 3일, 당일치기로 계획한 과정</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--t1:#212529;--t2:#495057;--t3:#868e96;--line:#e9ecef;--teal:#12b886;--tealbg:#f1f3f5;--code:#f8f9fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t1);font-family:"Noto Sans KR",-apple-system,"Apple SD Gothic Neo",sans-serif;word-break:keep-all}
+.top{height:4rem;display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;max-width:1728px;margin:0 auto}
+.logo{font-weight:700;font-size:1.5rem;color:var(--teal);letter-spacing:-.5px}
+.top span{color:var(--t3);font-size:.9rem}
+main{max-width:768px;margin:0 auto;padding:2rem 1rem 6rem}
+h1{font-size:3rem;line-height:1.5;letter-spacing:-.004em;margin:3rem 0 2rem;font-weight:800}
+.meta{display:flex;align-items:center;gap:.5rem;color:var(--t2);font-size:1rem}
+.meta b{color:var(--t1)}.meta i{color:var(--t3);font-style:normal}
+.tags{margin:.875rem 0 3rem;display:flex;flex-wrap:wrap;gap:.875rem}
+.tags a{background:var(--tealbg);color:var(--teal);border-radius:1rem;padding:0 1rem;height:2rem;line-height:2rem;font-size:1rem;text-decoration:none}
+.body{font-size:1.125rem;line-height:1.7;letter-spacing:-.004em;color:var(--t1)}
+.body p{margin:1.5rem 0;word-break:keep-all}
+.body h2{font-size:2rem;line-height:1.5;margin:4rem 0 1rem;font-weight:700}
+.body h3{font-size:1.5rem;line-height:1.5;margin:3rem 0 1rem;font-weight:700}
+.body blockquote{margin:2rem 0;padding:1rem 1.5rem;background:var(--tealbg);border-left:4px solid var(--teal);color:var(--t2);border-radius:2px}
+.body blockquote p{margin:0}
+.body ul{padding-left:1.5rem;margin:1.5rem 0}.body li{margin:.4rem 0}
+.body ul.chk{list-style:none;padding-left:.5rem}.body ul.chk input{accent-color:var(--teal);margin-right:.4rem}
+.tw{overflow-x:auto;margin:2rem 0}
+table{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.6}
+th{background:var(--code);text-align:left;font-weight:700}
+th,td{border:1px solid var(--line);padding:.75rem 1rem;vertical-align:top;min-width:90px}
+strong{font-weight:700}
+.top .right{display:flex;align-items:center;gap:1rem}
+.req{background:var(--teal);color:#fff;border:0;border-radius:1rem;height:2rem;padding:0 1rem;font:700 .9rem/2rem "Noto Sans KR",sans-serif;cursor:pointer}
+.req:hover{opacity:.85}
+dialog{width:min(640px,calc(100% - 2rem));height:min(760px,calc(100% - 2rem));padding:0;border:0;border-radius:8px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;border-bottom:1px solid var(--line)}
+.dh a{color:var(--teal);font-size:.85rem;margin-left:.75rem}
+.dh button{background:none;border:0;font-size:1.5rem;line-height:1;cursor:pointer;color:var(--t3)}
+dialog iframe{flex:1;width:100%;border:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* 모바일: 기본 스타일을 덮어쓰도록 style 맨 끝에 둡니다 */
+@media(max-width:768px){
+.top{height:3.5rem;padding:0 1rem}
+main{padding:.5rem 1.25rem 4rem}
+h1{font-size:1.75rem;line-height:1.4;margin:1.5rem 0 1rem;text-wrap:balance}
+.meta{flex-wrap:wrap;font-size:.875rem}
+.tags{margin:.75rem 0 2rem;gap:.5rem}
+.tags a{font-size:.875rem;padding:0 .75rem;height:1.75rem;line-height:1.75rem}
+.body{font-size:1rem}
+.body h2{font-size:1.5rem;margin:3rem 0 1rem}
+.body h3{font-size:1.2rem;margin:2.25rem 0 .75rem}
+.body blockquote{padding:.875rem 1rem}
+table{font-size:.9rem}
+th,td{padding:.6rem .7rem;min-width:0}
+th:first-child,td:first-child{width:5.5em}
+/* 열이 많은 표는 항목별 카드로 */
+table.cards,table.cards tbody,table.cards tr,table.cards td{display:block}
+table.cards thead{display:none}
+table.cards tr{border:1px solid var(--line);border-radius:8px;margin-bottom:.75rem;overflow:hidden}
+table.cards td{display:flex;gap:.75rem;border:0;padding:.3rem .875rem;width:auto}
+table.cards td::before{content:attr(data-label);flex:0 0 4.5em;color:var(--t3)}
+table.cards td:first-child{display:block;width:auto;background:var(--code);font-weight:700;padding:.6rem .875rem;margin-bottom:.3rem}
+table.cards td:first-child::before{content:none}
+table.cards td:last-child{padding-bottom:.7rem}
+/* 신청 창은 전체 화면, 누르는 영역은 손가락 크기로 */
+dialog{width:100%;max-width:100%;height:100%;height:100dvh;max-height:100%;margin:0;border-radius:0}
+.dh{padding:.25rem .25rem .25rem 1rem}
+.dh a{display:inline-block;padding:.5rem 0}
+.dh button{width:44px;height:44px;flex:none}
+.req{height:2.5rem;line-height:2.5rem;border-radius:1.25rem}
+/* 체크리스트: 줄이 넘어가면 글자끼리 맞춤 */
+.body ul.chk{padding-left:0}
+.body ul.chk li{padding:.25rem 0 .25rem 1.75rem;text-indent:-1.75rem}
+.body ul.chk input{width:1.15rem;height:1.15rem;margin:0 .6rem 0 0;vertical-align:-.2rem;text-indent:0}
+}
+</style></head><body>
+<div class="top"><div class="logo">velog</div><div class="right"><span>Blog</span><button type="button" class="req" id="reqBtn">다른 지역 신청하기</button></div></div>
+<dialog id="reqDlg" aria-labelledby="reqTitle">
+<div class="dh"><div><strong id="reqTitle">다른 지역 신청하기</strong><a href="https://airtable.com/appJF12f6hHlcxxXO/pagJcBFLGQd5fzH1G/form" target="_blank" rel="noopener">새 창에서 열기</a></div><button type="button" id="reqClose" aria-label="닫기">×</button></div>
+<iframe id="reqFrame" title="지역 신청 폼" data-src="https://airtable.com/embed/appJF12f6hHlcxxXO/pagJcBFLGQd5fzH1G/form"></iframe>
+</dialog>
+<main>
+<h1>8개월 아기와 크리스마스 연휴 3일, 당일치기로 계획한 과정</h1>
+<div class="meta"><b>육아 · 나들이 기록</b><i>·</i><i>2026년 12월 28일</i></div>
+<div class="tags"><a>크리스마스</a><a>아기와여행</a><a>8개월</a><a>당일치기</a><a>여행계획</a></div>
+<article class="body">
+<blockquote><p>이 글의 장소 정보는 2026-12-21에 조사한 내용입니다. 요금과 운영시간은 바뀔 수 있으니 방문 전에 꼭 확인하세요.</p></blockquote>
+<h2>도입</h2>
+<p>올해 크리스마스 연휴(12/25 금~12/27 일)는 처음으로 아기와 함께 보내는 연휴입니다. 아기는 8개월이에요.</p>
+<p>작년에는 부부 둘이서 양평 구하우스 미술관에 다녀왔고 만족도가 높았습니다. 올해도 그런 하루를 보내고 싶은데, 아기가 있으니 같은 방식으로는 안 됩니다. 그래서 장소부터 찾지 않고 <strong>조건부터 적었습니다.</strong> 조건을 정하고 나니 후보를 고르기가 훨씬 쉬워졌습니다.</p>
+<h2>본문</h2>
+<h3>1. 먼저 조건을 정했습니다</h3>
+<p>출발지는 남양주 별내이고, 숙박 없이 매일 집으로 돌아옵니다. 아래 조건은 필수와 권장으로 나눴습니다.</p>
+<div class="tw"><table><thead><tr><th>구분</th><th>조건</th></tr></thead><tbody><tr><td>필수</td><td>12/25는 오후 2시 이후에 시작</td></tr><tr><td>필수</td><td>12/26은 당일 코스, 12/27은 널널한 일정</td></tr><tr><td>필수</td><td>별내 출발 편도 2시간 이내</td></tr><tr><td>필수</td><td>실내 위주, 유모차 이동 가능</td></tr><tr><td>필수</td><td>수유실·기저귀 교환대 유무를 미리 확인</td></tr><tr><td>필수</td><td>한파에는 장시간 야외 활동 피하기</td></tr><tr><td>필수</td><td>낮잠·이유식·취침 시간을 고려해 일정 사이에 휴식 두기</td></tr><tr><td>권장</td><td>식당과 카페는 아기 의자가 있는 곳 우선</td></tr><tr><td>권장</td><td>일정을 일찍 마무리해 저녁 취침 루틴 지키기</td></tr><tr><td>필수</td><td>구하우스처럼 조용한 미술관과 카페 코스를 하루 이상 포함</td></tr><tr><td>권장</td><td>크리스마스 분위기를 즐길 수 있는 요소 포함</td></tr></tbody></table></div>
+<h3>2. 3일을 이렇게 나눴습니다</h3>
+<p><strong>12/25(금) 크리스마스: 하남 스타필드</strong></p>
+<p>당일은 야외 행사장이 혼잡하고 추울 것 같아 실내 코스로 정했습니다. 별내에서 편도 약 40분으로 예상했습니다. 14:00 출발, 15:00 도착, 16:30 카페, 17:30 식사, 19:00 전에 귀가하는 계획입니다.</p>
+<p><strong>12/26(토) 미술관 데이</strong></p>
+<p>양평, 가평, 파주 헤이리 중 한 곳을 고릅니다. 편도 약 1시간~1시간 20분으로 예상했습니다. 10:00 출발, 11:00 미술관, 12:30 점심, 14:00 카페, 15:30 귀가 출발입니다.</p>
+<p><strong>12/27(일) 널널한 날</strong></p>
+<p>오전은 쉬고, 11:00쯤 별내 근처에서 카페나 브런치를 먹습니다. 날씨가 좋으면 북한강 물의정원을 짧게 걷고, 추우면 실내로 바꿉니다.</p>
+<h3>3. 조사해 보니: 12/25 스타필드 하남</h3>
+<div class="tw"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>주소</td><td>경기도 하남시 미사대로 750</td></tr><tr><td>전화</td><td>1833-9001</td></tr><tr><td>운영</td><td>10:00~22:00, 연중무휴 (12/25 특별 시간은 확인하지 못함)</td></tr><tr><td>주차</td><td>무료 (공식 주차안내)</td></tr><tr><td>수유실</td><td>1층</td></tr><tr><td>기저귀 교환대</td><td>화장실에 있음</td></tr><tr><td>유모차 대여</td><td>1층 유니클로 매장 앞</td></tr><tr><td>크리스마스 행사</td><td>크리스마스 팩토리(레고 연출, 대형 트리) 2026-11-19~2027-01-17, BYD 크리스마스 팝업 2026-12-18~12-27</td></tr></tbody></table></div>
+<p>유모차 대여 기준은 자료마다 달랐습니다. 하나는 24개월 이하, 다른 하나는 2~36개월·15kg 이하입니다. 크리스마스 당일은 붐빌 수 있으니 유모차는 직접 가져갈 계획입니다. 식당별 아기 의자 여부는 확인하지 못했습니다.</p>
+<h3>4. 조사해 보니: 12/26 미술관 후보 5곳</h3>
+<p>가장 고민한 날입니다. 요금은 성인 2명 기준으로 계산했고 교통비는 뺐습니다.</p>
+<div class="tw"><table class="cards"><thead><tr><th>장소</th><th>주소</th><th>성인 2명</th><th>유모차</th><th>수유실</th></tr></thead><tbody><tr><td>구하우스 (양평)</td><td>경기도 양평군 서종면 무내미길 49-12</td><td>30,000원</td><td>확인 못 함</td><td>확인 못 함</td></tr><tr><td>이함캠퍼스 (양평)</td><td>경기도 양평군 강하면 강남로 370-18</td><td>30,000~40,000원</td><td>확인 못 함</td><td>확인 못 함</td></tr><tr><td>노랑다리미술관 (가평)</td><td>경기도 가평군 청평면 양진길 42-12</td><td>18,000원 (음료 포함)</td><td>확인 못 함</td><td>확인 못 함</td></tr><tr><td>아트센터 화이트블럭 (파주 헤이리)</td><td>경기도 파주시 탄현면 헤이리마을길 72</td><td>6,000원 (카페 이용 시 관람 무료)</td><td>확인 못 함</td><td>확인 못 함</td></tr><tr><td>뮤지엄헤이 (파주)</td><td>경기도 파주시 탄현면 평화로 885-43</td><td>50,000원 (36개월 이하 무료)</td><td>대부분 전시관 반입 가능, 일부 금지</td><td>1층</td></tr></tbody></table></div>
+<p>이 표에서 알게 된 점은 세 가지입니다.</p>
+<ul><li><strong>수유실이 확인된 곳은 뮤지엄헤이뿐입니다.</strong> 다만 미디어아트 전시라 조용한 분위기와는 거리가 있을 수 있습니다. 이건 제 판단이에요.</li><li><strong>구하우스와 이함캠퍼스가 취향에는 가장 맞지만,</strong> 유모차와 수유실은 직접 전화로 물어봐야 합니다.</li><li><strong>자료끼리 내용이 다른 곳이 많았습니다.</strong> 이함캠퍼스 성인 요금은 공식 관람안내에 20,000원, 공식 예약 페이지에 15,000원으로 달랐습니다. 노랑다리미술관은 토요일 운영 여부가 불확실하고, 약 1년 전 글이 근거라 가장 믿기 어려웠습니다.</li></ul>
+<h3>5. 조사해 보니: 12/27 별내·북한강</h3>
+<div class="tw"><table class="cards"><thead><tr><th>장소</th><th>주소</th><th>예상비용</th><th>메모</th></tr></thead><tbody><tr><td>버치 (브런치)</td><td>경기도 남양주시 식송1로 19</td><td>약 55,600원</td><td>입구에 계단이 있어 유모차를 들어 옮겼다는 후기가 있음</td></tr><tr><td>물의정원 (산책)</td><td>경기도 남양주시 조안면 북한강로 398</td><td>입장 무료</td><td>야외라 강바람이 차다는 후기가 있어 짧게만</td></tr><tr><td>아유 스페이스 (실내 대안)</td><td>경기도 남양주시 화도읍 북한강로1462번길 71</td><td>커피 2잔 약 18,000원</td><td>아기의자·기저귀교환대 있음</td></tr></tbody></table></div>
+<p>유모차가 필수 조건이라 버치는 한 번 더 확인해야 합니다. 추운 날에는 아기 편의시설이 확인된 아유 스페이스로 바꿀 생각입니다.</p>
+<h3>6. 찾지 못한 것</h3>
+<ul><li><strong>별내에서 각 장소까지의 이동 시간:</strong> 조사로 확인하지 못했습니다. 예상 시간은 계획 단계의 추정값이라 지도 앱으로 확인해야 합니다.</li><li><strong>2026년 크리스마스 연휴 특별 운영·휴무 공지:</strong> 확인한 페이지에서 찾지 못했습니다.</li><li><strong>식당·카페의 이유식 반입과 데우기 가능 여부</strong></li></ul>
+<h2>마무리</h2>
+<p>아기와 함께하는 첫 연휴 계획에서 가장 도움이 된 건 장소를 찾기 전에 조건을 적어 둔 것입니다. 조건이 있으니 후보를 비교하기 쉬웠고, 확인하지 못한 것도 분명하게 보였습니다.</p>
+<p>아직 정해지지 않은 것도 있습니다. 12/26 목적지는 구하우스나 이함캠퍼스에 전화해 유모차와 수유실을 물어본 뒤에 정할 예정입니다. 어려우면 수유실이 확인된 뮤지엄헤이가 대안이에요.</p>
+<p>출발 전에 챙길 것도 정리해 둡니다.</p>
+<ul class="chk"><li><input type="checkbox"> 방한용 겉싸개, 담요</li><li><input type="checkbox"> 이유식, 간식, 젖병 또는 수유용품</li><li><input type="checkbox"> 여벌 옷, 기저귀, 물티슈</li><li><input type="checkbox"> 유모차, 카시트</li><li><input type="checkbox"> 식당·카페 예약</li><li><input type="checkbox"> 방문 장소의 운영시간과 휴관일 확인</li></ul>
+<p>다음 글에서는 후보 장소를 하나씩 더 자세히 정리해 보겠습니다.</p>
+</article>
+</main><script>
+document.querySelectorAll('table.cards').forEach(t=>{
+const h=[...t.querySelectorAll('th')].map(th=>th.textContent);
+t.querySelectorAll('tbody tr').forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.label=h[i]));
+});
+const dlg=document.getElementById('reqDlg'),frame=document.getElementById('reqFrame');
+document.getElementById('reqBtn').onclick=()=>{if(!frame.src)frame.src=frame.dataset.src;dlg.showModal()};
+document.getElementById('reqClose').onclick=()=>dlg.close();
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+</script>
+</body></html>
